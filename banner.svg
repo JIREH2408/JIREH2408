@@ -1,0 +1,48 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#131B2E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Contenedor principal -->
+  <rect width="850" height="220" rx="16" fill="url(#cardBg)" stroke="#263042" stroke-width="1.5"/>
+
+  <!-- Barra de acento vertical izquierda -->
+  <rect x="34" y="35" width="5" height="150" rx="2.5" fill="url(#accentLine)"/>
+
+  <!-- Etiqueta superior -->
+  <text x="54" y="54" font-family="Consolas, Monaco, monospace" font-size="12" font-weight="700" fill="#22D3EE" letter-spacing="1.8">FULL STACK DEVELOPER  //  MEDELLÍN, CO</text>
+
+  <!-- Nombre -->
+  <text x="54" y="102" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Jireh Arango Castañeda</text>
+
+  <!-- Subtítulo profesional -->
+  <text x="54" y="134" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#94A3B8">Desarrollo Web Full Stack · Frontend &amp; Backend · Datos</text>
+
+  <!-- Píldoras inferiores -->
+  <rect x="54" y="156" width="144" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="126" y="174" font-family="Consolas, Monaco, monospace" font-size="11.5" fill="#E2E8F0" text-anchor="middle">React &amp; TypeScript</text>
+
+  <rect x="208" y="156" width="156" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="286" y="174" font-family="Consolas, Monaco, monospace" font-size="11.5" fill="#E2E8F0" text-anchor="middle">Node.js · Python · C#</text>
+
+  <rect x="374" y="156" width="110" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="429" y="174" font-family="Consolas, Monaco, monospace" font-size="11.5" fill="#38BDF8" text-anchor="middle">SQL &amp; NoSQL</text>
+
+  <!-- Panel derecho de enfoque -->
+  <rect x="545" y="34" width="270" height="152" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="568" y="64" font-family="Consolas, Monaco, monospace" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1">CORE FOCUS</text>
+  <line x1="568" y1="74" x2="792" y2="74" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="568" y="99" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#CBD5E1">▸ Aplicaciones Web Full Stack</text>
+  <text x="568" y="123" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#CBD5E1">▸ APIs REST &amp; Bases de Datos</text>
+  <text x="568" y="147" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#CBD5E1">▸ Metodología Ágil Scrum</text>
+  <text x="568" y="171" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#22D3EE">▸ Tendencias Ocupacionales</text>
+</svg>
